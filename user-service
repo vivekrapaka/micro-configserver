@@ -4,7 +4,7 @@ server.servlet.context-path = /user
 
 #Single jar file monalithic.  planning 
 
-
+secritkey =vivekkumar
 #Database
 #spring.datasource.url=jdbc:postgresql://localhost:5432/microservice
 #spring.datasource.username=postgres
